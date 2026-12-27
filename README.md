@@ -4,6 +4,8 @@ Scripts to set up a headless Debian/Ubuntu box as a Music Player Daemon (MPD)
 audio server, with myMPD (web UI), mpDris2 (MPRIS2/D-Bus bridge), MergerFS
 pooled storage, Docker, and automatic security updates.
 
+Part of [MPD Music Tools](https://github.com/bonelifer/mpd-music-tools), a list of related tools for MPD, myMPD and music libraries.
+
 Run everything interactively via `menu.sh`, or run individual scripts
 directly. Most scripts must be run as root (`sudo ./script.sh`); each checks
 for this itself and exits with an error if not.
